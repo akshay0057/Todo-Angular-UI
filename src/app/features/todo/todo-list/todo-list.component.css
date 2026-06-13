@@ -1,0 +1,182 @@
+:host {
+    display: block;
+    background: #f4f6f9;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Cards */
+
+.card {
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+/* Header */
+
+.header-card {
+    background: linear-gradient(
+        135deg,
+        #c5c3e4,
+        #b7b5ba
+    );
+}
+
+.add-btn {
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 10px 20px;
+}
+
+/* Search */
+
+.search-input {
+    height: 50px;
+    border-radius: 12px;
+    border: 1px solid #dee2e6;
+}
+
+.search-btn {
+    height: 50px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+/* Total Count */
+
+.total-records .count {
+    font-size: 28px;
+    font-weight: 700;
+    color: #4f46e5;
+}
+
+/* Table */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead {
+    background: #f8f9fa;
+}
+
+.table th {
+    padding: 16px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.table td {
+    padding: 16px;
+    vertical-align: middle;
+}
+
+.table tbody tr {
+    transition: background-color 0.25s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9ff;
+}
+
+/* Description */
+
+.description-column {
+    max-width: 350px;
+    white-space: normal;
+    word-break: break-word;
+}
+
+/* Badges */
+
+.badge {
+    font-size: 0.85rem;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 10px;
+}
+
+/* Pagination */
+
+.page-info {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0c0c0f;
+}
+
+.page-size-dropdown {
+    width: 120px;
+    border-radius: 10px;
+}
+
+/* Empty State */
+
+.empty-state h5 {
+    color: #6c757d;
+}
+
+.empty-state small {
+    color: #adb5bd;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .page-info {
+        display: block;
+        margin: 12px 0;
+    }
+
+    .page-size-dropdown {
+        width: 100%;
+    }
+
+    .table th,
+    .table td {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+.btn-group .btn {
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.btn-check:checked + .btn-outline-primary {
+
+    background: #0d6efd;
+    color: white;
+}
+
+.btn-check:checked + .btn-outline-success {
+
+    background: #198754;
+    color: white;
+}
+
+.btn-check:checked + .btn-outline-warning {
+
+    background: #ffc107;
+    color: #000;
+}
+
+.btn-group .btn:hover {
+
+    transform: translateY(-2px);
+}
+
+.total-records {
+
+    text-align: center;
+}
